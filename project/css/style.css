@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    color: black;
+}
+header {
+    margin-bottom: 10px;
+    background: linear-gradient(45deg, #00ccff,#0044cca9,#00d9ffa5,#8809ff);
+    /* background-color: #473e; */
+    color: #fff;
+    border-radius: 0 0 70px 70px;
+}
+
+header h1{
+    margin-bottom: 10px;
+}
+h1{
+    text-align: center;
+    width: 40%;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 30px 0;
+}
+.parent{
+    display: flex;
+    justify-content: space-around;
+    padding-bottom: 5px;
+}
+ .parent li a{
+    text-decoration: none;
+    color: #fff;
+    margin-top: 6px;
+    display: inline-block;
+} 
+
+.parent li a:hover{
+    border-bottom: 2px solid #f1916d;
+    font-size: 20px;
+}
+li{
+    list-style: none;
+    font-size: 18px;
+}
+footer{
+    text-align: center;
+    margin-top: 50px;
+  
+}
+.follow{
+   box-shadow: 0 5px 30px 0 rgb(0 0 0 / 25%);
+   border-radius: 30px;
+   padding: 15px 0;
+   margin: 0 auto 10px;
+    border-top: 6px solid #473e;
+    color:#06142e;
+    background: linear-gradient(45deg, #00ccff,#0044cca9,#00d9ffa5,#8809ff);
+}
+form{
+    text-align: center;
+    direction: rtl;
+} 
+
+
+.container {
+    background: white;
+    color: black;     
+    width: 50%;
+    margin: 0px auto;
+    padding: 20px;
+    
+}
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+.form-group {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+label {
+    width: 150px; /* عرض ثابت للاسم */
+    margin-bottom: 0;
+}
+input, select, textarea {
+    flex: 1; /* استغل المساحة المتاحة */
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    text-align: right;
+}
+button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 20%;
+    font-size: 16px;
+}
+button:hover {
+    background-color: #0056b3;
+    color: #06142e;
+}
